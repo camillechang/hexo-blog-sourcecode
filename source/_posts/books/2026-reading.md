@@ -12,6 +12,7 @@ categories: books
 | 书名 | 作者 | 读完 | 评价 | 笔记 |
 |------|------|------|------|------|
 | 《少有人走的路》 · *The Road Less Traveled* | M. Scott Peck | 12-04 | worth | [笔记](/2026/12/04/books/2026-12-the-road-less-traveled/) |
+| 《如何不孤独终老》 · *How to Not Die Alone* | Logan Ury | 12-04 | worth | [笔记](/2026/12/04/books/2026-12-how-to-not-die-alone/) |
 
 评价随手写：`worth` 值得 / `ok` 一般 / `reread` 会重读。
 
