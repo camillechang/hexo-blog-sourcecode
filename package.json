@@ -7,7 +7,8 @@
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server",
-    "dev": "hexo clean && hexo g && hexo s"
+    "dev": "hexo clean && hexo g && hexo s",
+    "new:book": "hexo new book"
   },
   "hexo": {
     "version": "6.3.0"

@@ -1,0 +1,46 @@
+---
+title: "2026 Reading List"
+date: 2026-01-01 12:00:00
+tags: [books, reading-2026, index]
+categories: books
+---
+
+年度读书索引：每读完一本，在表里加一行，并链到该书的笔记帖。写笔记可用仓库里的模板（见文末）。
+
+## 今年在读 / 已读
+
+| 书名 | 作者 | 读完 | 评价 | 笔记 |
+|------|------|------|------|------|
+| 《少有人走的路》 · *The Road Less Traveled* | M. Scott Peck | 12-04 | worth | [笔记](/2026/12/04/books/2026-12-the-road-less-traveled/) |
+
+评价随手写：`worth` 值得 / `ok` 一般 / `reread` 会重读。
+
+## 年度主题（年底再补）
+
+今年反复出现的想法、我在变什么：
+
+- 
+
+## 书架（想读）
+
+- 
+
+---
+
+## 怎么写下一本书的笔记
+
+1. **复制模板**：`source/_drafts/book-note-template.md` → 另存为 `source/_posts/books/2026-MM-书名简称.md`
+2. **或用命令**（在项目根目录）：
+   ```bash
+   npx hexo new book "Road Less Traveled"
+   ```
+   会按 `scaffolds/book.md` 生成新文件（需自己移到 `_posts/books/` 或改 `new_post_name`）。
+3. **结构**：`观点清单` 可以很长；`对我最重要的几点` 和 `我准备怎么用` 务必写，等于重读一遍。
+4. **发网站**：push 到 `main`，CI 会部署；本地预览：`npm run dev`。
+5. 回到本页表格 **加一行链接**。
+
+---
+
+## 中文版（备忘）
+
+同一套流程：清单随便长，重点在 ⭐ 和「怎么用」；年终只改 **年度主题** 和表格。
