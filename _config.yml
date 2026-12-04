@@ -71,6 +71,16 @@ index_generator:
 # Category & Tag
 default_category: uncategorized
 category_map:
+  books: 读书
+  Life: 生活
+  "Travel Diary": 旅行日记
+  Finance: 理财
+  money: 理财
+  work: 工作
+  AWS: 技术·AWS
+  CKA: 技术·K8s
+  DevOps: 技术·DevOps
+  Hexo: 站内
 tag_map:
 
 # Metadata elements

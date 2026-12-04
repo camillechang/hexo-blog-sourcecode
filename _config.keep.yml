@@ -66,12 +66,13 @@ social_contact:
 # Navigation menu
 # ---------------------------------------------------------------------------------------
 menu:
-  Home: /
-  Archives: /archives
-  Categories: /categories
-  Tags: /tags
-  # Links: /links
-  About: /about
+  导览: /guide/
+  读书: /categories/books/
+  旅行: /categories/Travel-Diary/
+  生活: /categories/Life/
+  最新: /archives/
+  分类: /categories/
+  关于: /about
   # Changelog: /changelog
   # ......
 
@@ -80,11 +81,11 @@ menu:
 # ---------------------------------------------------------------------------------------
 home_article:
   category:
-    enable: true # show category in home page article block
-    limit: 3 # max number of categories shown in home page article block
+    enable: true # show category on each post card (首页时间线)
+    limit: 3
   tag:
-    enable: true # show tags in home page article block
-    limit: 5 # max number of tags shown in home page article block
+    enable: false
+    limit: 5
 
 # ---------------------------------------------------------------------------------------
 # Post page Settings
