@@ -66,13 +66,13 @@ social_contact:
 # Navigation menu
 # ---------------------------------------------------------------------------------------
 menu:
-  导览: /guide/
-  读书: /categories/books/
-  旅行: /categories/Travel-Diary/
-  生活: /categories/Life/
-  最新: /archives/
-  分类: /categories/
-  关于: /about
+  Home: /guide/
+  Books: /categories/books/
+  Travel: /categories/Travel-Diary/
+  Life: /categories/Life/
+  Latest: /archives/
+  Categories: /categories/
+  About: /about
   # Changelog: /changelog
   # ......
 

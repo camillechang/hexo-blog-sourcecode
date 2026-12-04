@@ -4,8 +4,8 @@
 
 # Site
 title: Camille Blog
-subtitle: 在生活中寻找生命的意义
-description: 在有限的人生里认真体验，享受独处，勇敢去爱，并努力创造一点对世界有用的东西。
+subtitle: Life, books, travel, and notes in public
+description: Personal notes on life, reading, travel, growth, and work—mostly English posts with some Chinese.
 keywords: life, meaning, growth, travel, love, technology, finance, books
 author: Camille
 language:
@@ -71,16 +71,16 @@ index_generator:
 # Category & Tag
 default_category: uncategorized
 category_map:
-  books: 读书
-  Life: 生活
-  "Travel Diary": 旅行日记
-  Finance: 理财
-  money: 理财
-  work: 工作
-  AWS: 技术·AWS
-  CKA: 技术·K8s
-  DevOps: 技术·DevOps
-  Hexo: 站内
+  books: Books
+  Life: Life
+  "Travel Diary": Travel
+  Finance: Finance
+  money: Finance
+  work: Work
+  AWS: AWS
+  CKA: Kubernetes
+  DevOps: DevOps
+  Hexo: Site
 tag_map:
 
 # Metadata elements
