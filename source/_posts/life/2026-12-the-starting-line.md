@@ -1,11 +1,11 @@
 ---
-title: "The Starting Line Was Not the Same"
+title: "To Love Someone Is to Want Them Happy"
 date: 2026-12-19 18:30:00
 tags: [Life, Growth, relationships]
 categories: Life
 ---
 
-### The Starting Line Was Not the Same
+### To Love Someone Is to Want Them Happy
 
 Today something small made an old fact clear again.
 
@@ -19,6 +19,8 @@ The person I am seeing grew up on a different starting line. He has worked for m
 
 I also understand something about living alone. In a time when people can support themselves, a life on my own can be a good life.
 
+Not every love goes both ways. Not everyone wants the traditional path of marriage, children, and one shared life.
+
 I like him. I love him. I cannot turn him into mine. I can stay close in the way that is honest. I can like him, and I can watch him do the things he wants, for his own reasons, and be glad when he is happy. I can accept that he may not choose me, and that we may not end up together. I still like that someone like him exists in my life.
 
 I do not know what comes later. I might raise a child on my own. I might keep living alone. Nobody knows. What I can do is fill the days, enjoy them, and leave as little regret as I can.
@@ -27,7 +29,7 @@ I do not know what comes later. I might raise a child on my own. I might keep li
 
 ## 中文版
 
-### 起跑线本来就不一样
+### 爱一个人，大概就是希望他幸福
 
 今天一件不大的事，又让我想明白了一点。
 
@@ -40,6 +42,8 @@ I do not know what comes later. I might raise a child on my own. I might keep li
 我的约会对象出生时的起跑线，比我靠前很多。他工作了很多年，职位也比我高，有很多让我羡慕的地方。但这些不是重点。我从他身上学到的，是面对压力时的平静。还有《少有人走的路》里说的：接受现实。想做成更大的事，就得付出努力。
 
 我还想明白一点。现在大家都能独立养活自己，一个人生活其实也挺好。
+
+并不是所有的爱情都是双向的。也不是所有人都想要传统的结婚生子、一起过一辈子。
 
 我喜欢他，我爱他。我不能把他变成我的。我愿意靠近他，愿意喜欢他，愿意看他去做自己喜欢的事、为自己想做的事开心。我接受他可以不喜欢我，也可以不和我在一起。只要他开心就好。我喜欢生活里有这样一个人。
 
