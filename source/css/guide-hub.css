@@ -1,0 +1,54 @@
+/* Guide/Home hub only. Loaded from source/guide/index.md.
+   Keep theme page-template does not render page.title when content exists,
+   and markdown heading/table styles make a short hub look like sparse docs. */
+
+.page-template-content h1 {
+  margin: 0 0 0.35em;
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--second-text-color);
+}
+
+.page-template-content h2 {
+  margin: 1.55em 0 0.3em;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.page-template-content h2 .headerlink {
+  display: none;
+}
+
+.page-template-content p {
+  margin: 0.3em 0;
+  line-height: 1.65;
+  max-width: 40rem;
+}
+
+.page-template-content ul {
+  margin: 0.45em 0 0;
+  padding: 0;
+  max-width: 40rem;
+}
+
+.page-template-content ul > li {
+  margin: 0.15em 0 0.15em 1.15em;
+  line-height: 1.7;
+}
+
+.page-template-content a {
+  border-bottom-color: var(--third-text-color);
+}
+
+@media (max-width: 768px) {
+  .page-template-content h1 {
+    font-size: 1.4rem;
+  }
+
+  .page-template-content h2 {
+    font-size: 1.12rem;
+    margin-top: 1.35em;
+  }
+}
