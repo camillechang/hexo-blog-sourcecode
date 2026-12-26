@@ -67,8 +67,8 @@ social_contact:
 # ---------------------------------------------------------------------------------------
 menu:
   Home: /guide/
-  Books: /categories/books/
-  Travel: /categories/Travel-Diary/
+  Books: /categories/Books/
+  Travel: /categories/Travel/
   Life: /categories/Life/
   Latest: /archives/
   Categories: /categories/
