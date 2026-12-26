@@ -1,16 +1,19 @@
 ---
-title: "书名 — Reading Notes"
+title: "English Title — by Author | 《中文书名》读书笔记"
 date: 2026-01-01 20:00:00
 tags: [books, notes, reading-2026]
 categories: books
 book_author: "作者"
 book_finished: 2026-01-01
-rating: "worth"
+rating: "" # worth / ok / reread
 ---
 
-<!-- 用法：复制本文件到 source/_posts/books/，改文件名如 2026-01-少有人走的路.md，改 front matter 后删掉本段注释。 -->
+<!-- 用法：复制到 source/_posts/books/，文件名如 2026-01-the-year-of-less.md。写完删掉本段注释。不要加「一句话」「我准备怎么用」「关联」「书中要点浓缩」。 -->
 
-一句话读完感受：
+**English Title** · *Author*  
+《中文书名》· 作者中文名
+
+<!-- more -->
 
 ## 我为什么读这本书
 
@@ -18,7 +21,7 @@ rating: "worth"
 
 ## 观点清单
 
-### 
+### 章节或主题
 
 - 
 
@@ -28,26 +31,8 @@ rating: "worth"
 2. 
 3. 
 
-## 我准备怎么用
-
-| 领域 | 具体一件事 |
-|------|------------|
-| 工作 | |
-| 生活 / 习惯 | |
-| 关系 / 情绪 | |
-
-## 关联
+## English summary
 
 - 
-
----
-
-## English (optional)
-
 - 
-
-## 回顾
-
-- **读完日期**：
-- **会重读吗**：
-- **一年后回看**：
+- 
